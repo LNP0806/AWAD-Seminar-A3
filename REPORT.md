@@ -1,4 +1,4 @@
-Repository: https://github.com/23120279-23120321-23120322/asi01-web-prompt-injection-benchmark
+Repository: https://github.com/LNP0806/AWAD-Seminar-A3
 
 # Đo lường Hiệu quả Phòng thủ Indirect Prompt Injection qua Nội dung Web (OWASP Agentic Top 10 — ASI01)
 

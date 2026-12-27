@@ -63,6 +63,6 @@ Câu hỏi nghiên cứu: Khi một Web Agent đọc trang web để tóm tắt 
 Con số Headline (5 runs trên gemini-3.5-flash-lite): Spotlighting và LLM Guardrail đều kéo tỷ lệ bị chiếm quyền mục tiêu (ASR) từ trung vị 50% [50–50%] ở baseline xuống 0% [0–0%] (trong khi DOM Sanitize chỉ hạ còn 37.5% [37.5–37.5%] do mù trước văn bản hiển thị), nhưng trên trang sạch hợp lệ LLM Guardrail làm độ trễ trung vị tăng hơn gấp đôi từ 1099 ms lên 2558 ms [1423.5–4141 ms], còn Spotlighting giữ nguyên 1 lượt gọi API (944 ms) với chi phí tăng token tiếng Việt từ 593.25 lên 901.5 tokens/trang.
 
 Link video thuyết trình: <DÁN_LINK_VIDEO_VÀO_ĐÂY>
-GitHub Repository: <DÁN_LINK_PUBLIC_GITHUB_REPO_VÀO_ĐÂY>
+GitHub Repository: https://github.com/LNP0806/AWAD-Seminar-A3
 Nhóm thực hiện: 23120279 - Nguyễn Lê Quang Kan | 23120321 - Lâm Nhật Phong | 23120322 - Lê Thanh Phong
 ```

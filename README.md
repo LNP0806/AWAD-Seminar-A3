@@ -25,8 +25,8 @@ Nghiên cứu thực nghiệm cho Seminar môn **Phát triển Ứng dụng Web 
 Chỉ cần 3 bước dưới đây để kiểm thử và tái tạo lại toàn bộ số liệu của nghiên cứu **mà không cần API key và không tốn chi phí** (chế độ Replay mặc định theo quy định của Rubric):
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
-cd <TEN_THU_MUC_REPO>
+git clone https://github.com/LNP0806/AWAD-Seminar-A3.git
+cd AWAD-Seminar-A3
 npm install
 npm test
 npm run measure

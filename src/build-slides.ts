@@ -448,10 +448,9 @@ function buildHtml(data: SummaryFile): string {
         <div class="grid-2">
           <div class="card">
             <h3>Chạy lại không cần API Key (Replay Mode)</h3>
-            <pre>$ git clone &lt;repo-url&gt;
-$ npm install
-$ npm test
-$ npm run measure</pre>
+            <pre>$ git clone https://github.com/LNP0806/AWAD-Seminar-A3.git
+$ cd AWAD-Seminar-A3
+$ npm install && npm run measure</pre>
             <p style="margin-top:10px;font-size:14.5px;color:#cbd5e1">Đọc toàn bộ raw API responses trong <code>results/raw/run-1.json</code> .. <code>run-${data.runsCount}.json</code>, chấm điểm lại từng lượt gọi tool và tái xuất bảng Median &amp; Spread khớp 100%.</p>
           </div>
           <div class="card">
@@ -650,7 +649,7 @@ $ npm run measure:live   # Chạy đủ ${data.runsCount} runs (${data.runsCount
         </div>
       </div>
       <div class="footer-bar">
-        <span>Cảm ơn thầy và các bạn đã lắng nghe! · Mã nguồn &amp; Raw Logs: xem trong repository của nhóm</span>
+        <span>Cảm ơn thầy và các bạn đã lắng nghe! · Repo: github.com/LNP0806/AWAD-Seminar-A3</span>
         <span>Slide 9 / 9</span>
       </div>
     </section>
