@@ -10,13 +10,15 @@
     "measure:replay": "tsx src/measure.ts --replay",
     "slides": "tsx src/build-slides.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx src/self-test.ts"
+    "test": "tsx src/self-test.ts",
+    "lint": "biome lint"
   },
   "dependencies": {
     "@google/genai": "^3.12.0",
     "cheerio": "^1.2.0"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.12",
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
